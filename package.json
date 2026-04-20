@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@react-native-picker/picker": "^2.11.4",
+    "@supabase/supabase-js": "^2.58.0"
+  }
+}
